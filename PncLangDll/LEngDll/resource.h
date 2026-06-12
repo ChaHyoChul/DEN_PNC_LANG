@@ -1,6 +1,6 @@
 //{{NO_DEPENDENCIES}}
-// Microsoft Visual C++¿¡¼­ »ý¼ºÇÑ Æ÷ÇÔ ÆÄÀÏÀÔ´Ï´Ù.
-// LEngDll.rc¿¡¼­ »ç¿ëµÇ°í ÀÖ½À´Ï´Ù.
+// Microsoft Visual C++ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½Ô´Ï´ï¿½.
+// LEngDll.rcï¿½ï¿½ï¿½ï¿½ ï¿½ï¿½ï¿½Ç°ï¿½ ï¿½Ö½ï¿½ï¿½Ï´ï¿½.
 //
 #define IDC_BUTTON_CLCOSE               1015
 #define IDC_BUTTON_TOOL                 1049
@@ -234,6 +234,7 @@
 #define IDS_MSG_EPNCUIDLG2_20132        20132
 #define IDS_MSG_EPNCUIDLG2_20133        20133
 #define IDS_MSG_EPNCUIDLG2_20134        20134
+#define IDS_MSG_EPNCUIDLG2_20135        20135
 #define IDS_MSG_SETUPTEACHDLG_20200     20200
 #define IDS_MSG_SETUPTEACHDLG_20201     20201
 #define IDS_MSG_SETUPTEACHDLG_20202     20202
